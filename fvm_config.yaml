@@ -1,0 +1,8 @@
+# FVM configuration file
+# See: https://fvm.app/docs/guides/configuration
+flutter:
+  # Set the Flutter SDK version to use for this project
+  # Example: stable, 3.7.0, or a custom channel
+  # version: stable
+  # To use a custom path, uncomment and set below
+  # path: /path/to/flutter

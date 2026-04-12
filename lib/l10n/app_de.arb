@@ -1,0 +1,11 @@
+{
+  "@locale": "de",
+  "hello": "Hallo",
+  "goodbye": "Tschüss",
+  "welcome": "Willkommen",
+  "appTitle": "Clear Zone",
+  "playVsAi": "Spiele gegen KI",
+  "twoPlayersOneDevice": "2 Spieler 1 Gerät",
+  "twoPlayersOnline": "2 Spieler Online",
+  "settings": "Einstellungen"
+}

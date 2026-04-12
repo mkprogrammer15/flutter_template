@@ -1,0 +1,9 @@
+{
+  "@locale": "en",
+  "hello": "Hello",
+  "appTitle": "Clear Zone",
+  "playVsAi": "Play vs AI",
+  "twoPlayersOneDevice": "2 Players 1 Device",
+  "twoPlayersOnline": "2 Players Online",
+  "settings": "Settings"
+}

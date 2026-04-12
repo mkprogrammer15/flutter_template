@@ -1,0 +1,11 @@
+{
+  "@locale": "ru",
+  "hello": "Привет",
+  "goodbye": "Пока",
+  "welcome": "Добро пожаловать",
+  "appTitle": "Клир Зон",
+  "playVsAi": "Играть против ИИ",
+  "twoPlayersOneDevice": "2 игрока 1 устройство",
+  "twoPlayersOnline": "2 игрока онлайн",
+  "settings": "Настройки"
+}
